@@ -1,0 +1,17 @@
+Random Number Generator using Python
+
+
+A simple Random Number Generator built using Python that generates a random number within a specified range.
+
+This project demonstrates the use of Python's random module and basic programming concepts such as user input, variables, and conditional logic.
+
+#Features
+
+Generates random numbers instantly
+Allows custom number ranges (if implemented)
+Beginner-friendly project
+Uses Python's built-in random module
+Simple and interactive
+
+#Technologies Used
+Python
